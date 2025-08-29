@@ -224,8 +224,8 @@ const Contact = () => {
             <div>
               <h3 className="font-bold text-lg mb-2">Primary Service Area</h3>
               <p className="text-gray-600">
-                Texas, Louisiana, Oklahoma<br />
-                Arkansas, New Mexico
+                Kerala, Tamil Nadu<br />
+                (Services Available All Over India)
               </p>
             </div>
             <div>
