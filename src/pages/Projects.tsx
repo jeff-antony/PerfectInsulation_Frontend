@@ -74,7 +74,10 @@ const Projects = () => {
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
             <div>
-              <div className="text-3xl font-bold text-blue-600 mb-2">{projects.length}+</div>
+              <div className="text-3xl font-bold text-blue-600 mb-2">
+                {/* {projects.length}+ */}
+                50+
+                </div>
               <div className="text-gray-700">Projects Completed</div>
             </div>
             <div>
